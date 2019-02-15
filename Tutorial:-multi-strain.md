@@ -1,4 +1,4 @@
-# Tutorial
+# Tutorial for multi-strain bacterial RNA-Seq
 
 Here we will describe a stepwise tutorial on preparing a reference and using **bacpipe** to process RNA-Seq experiments. 
 
